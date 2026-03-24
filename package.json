@@ -1,0 +1,24 @@
+{
+  "name": "mobius-socket-nodejs",
+  "version": "1.0.0",
+  "description": "Testing server with Express REST API and WSS notifications with acknowledgment and retry logic",
+  "main": "src/server.js",
+  "scripts": {
+    "generate-certs": "bash scripts/generate-certs.sh",
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [
+    "websocket",
+    "wss",
+    "express",
+    "notifications"
+  ],
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "express": "^5.2.1",
+    "uuid": "^13.0.0",
+    "ws": "^8.20.0"
+  }
+}
